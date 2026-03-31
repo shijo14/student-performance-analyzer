@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Performance Analyzer (SDG 4: Quality Education)
 
 An intelligent full-stack system designed to predict student academic performance using Deep Learning (LSTM) to support **SDG 4: Quality Education**.
@@ -68,3 +69,6 @@ By using an LSTM model to analyze sequential academic data, educators can:
 - **Identify weak students early**: Before failure occurs.
 - **Improve academic outcomes**: Provide tailored mentorship.
 - **Reduce dropout rates**: Ensure inclusive and equitable quality education.
+=======
+# student-performance-analyzer
+>>>>>>> 99c1ed1102f0bddec13a73a4ce557e8110fd5236
