@@ -1,0 +1,42 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# ML model artifacts (large binary files)
+*.keras
+*.h5
+*.pkl
+models/
+
+# SQLite database
+*.db
+
+# Logs
+*.log
+
+# Build output
+dist/
+build/
+frontend/dist/
