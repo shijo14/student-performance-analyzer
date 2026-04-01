@@ -11,7 +11,7 @@ const AdminDashboard = () => {
         const fetchStats = async () => {
             try {
                 const token = localStorage.getItem('token');
-                const response = await axios.get('http://localhost:8000/admin/dashboard', { headers: { Authorization: `Bearer ${token}` } });
+                const response = await axios.get('http://13.60.63.146:8000/admin/dashboard', { headers: { Authorization: `Bearer ${token}` } });
                 setStats(response.data);
             } catch (err) { console.error("Failed to fetch admin stats", err); } 
             finally { setLoading(false); }

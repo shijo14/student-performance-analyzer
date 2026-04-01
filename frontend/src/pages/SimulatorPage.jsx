@@ -5,7 +5,7 @@ import {
   AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine
 } from 'recharts';
 
-const API = 'http://localhost:8000';
+const API = 'http://13.60.63.146:8000';
 
 // Debounce hook
 function useDebounce(fn, delay) {

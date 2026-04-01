@@ -15,7 +15,7 @@ const SignupPage = () => {
     e.preventDefault();
     setError('');
     try {
-      await axios.post('http://localhost:8000/signup', {
+      await axios.post('http://13.60.63.146:8000/signup', {
         full_name: fullName, email, password,
       });
       setSuccess(true);

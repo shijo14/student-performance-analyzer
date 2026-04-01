@@ -15,7 +15,7 @@ const LoginPage = () => {
     e.preventDefault();
     setError('');
     try {
-      const response = await axios.post('http://localhost:8000/login', { email, password });
+      const response = await axios.post('http://13.60.63.146:8000/login', { email, password });
       login(response.data.user, response.data.access_token);
       navigate(response.data.user.role === 'admin' ? '/admin' : '/dashboard');
     } catch (err) {

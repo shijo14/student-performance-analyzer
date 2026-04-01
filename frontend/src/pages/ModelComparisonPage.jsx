@@ -7,7 +7,7 @@ import {
   LineChart, Line,
 } from 'recharts';
 
-const API = 'http://localhost:8000';
+const API = 'http://13.60.63.146:8000';
 
 const ICONS = { brain: Brain, cpu: Cpu, layers: Layers, network: Network };
 

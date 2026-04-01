@@ -66,7 +66,7 @@ const StudentDashboard = () => {
     try {
       const token = localStorage.getItem('token');
       const history = semesters.map(s => [s.attendance, s.study_hours, s.prev_score, s.assignment]);
-      const response = await axios.post('http://localhost:8000/predict',
+      const response = await axios.post('http://13.60.63.146:8000/predict',
         { history }, { headers: { Authorization: `Bearer ${token}` } }
       );
       setPrediction(response.data);
